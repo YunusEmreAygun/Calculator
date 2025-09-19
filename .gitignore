@@ -1,0 +1,14 @@
+*.vsidx
+Project/.vs/Project/v17/.suo
+Project/.vs/Project/v17/DocumentLayout.backup.json
+Project/.vs/Project/v17/DocumentLayout.json
+Project/Calculator/bin/Debug/Calculator.exe
+Project/Calculator/bin/Debug/Calculator.exe.config
+Project/Calculator/bin/Debug/Calculator.pdb
+Project/Calculator/obj/Debug/.NETFramework,Version=v4.7.2.AssemblyAttributes.cs
+Project/Calculator/obj/Debug/Calculator.csproj.AssemblyReference.cache
+Project/Calculator/obj/Debug/Calculator.pdb
+Project/Calculator/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
+Project/Calculator/obj/Debug/Calculator.exe
+Project/Calculator/obj/Debug/Calculator.csproj.FileListAbsolute.txt
+Project/Calculator/obj/Debug/Calculator.csproj.CoreCompileInputs.cache
